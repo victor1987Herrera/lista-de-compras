@@ -1,0 +1,1 @@
+necesito cear una app para listas de compras y no usar mas el papel, algo sencillo y que sea gratis, subir s render o donde tu estimes conveniuente, usa el conector de chrome si es necesario, sube mi codigo a mi github usa el modelo opus 5.5

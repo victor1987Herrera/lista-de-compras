@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Lista de compras</title>
+  <meta name="theme-color" content="#1f7a4d">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Compras">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon-192.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <h1>🛒 Lista de compras</h1>
+    <p id="resumen" class="resumen">Nada pendiente</p>
+  </header>
+
+  <form id="form" class="agregar" autocomplete="off">
+    <input id="entrada" type="text" placeholder="Ej: 2 leche, pan, huevos…" enterkeyhint="done" aria-label="Producto">
+    <button type="submit" aria-label="Agregar">＋</button>
+  </form>
+  <p class="ayuda">Puedes agregar varios separados por coma. Un número al inicio es la cantidad.</p>
+
+  <section id="sugerencias" class="sugerencias" aria-label="Productos frecuentes"></section>
+
+  <main>
+    <ul id="pendientes" class="lista"></ul>
+    <div id="vacio" class="vacio">
+      <p>Tu lista está vacía.</p>
+      <p>Escribe arriba lo que necesitas comprar.</p>
+    </div>
+    <h2 id="tituloComprados" class="subtitulo" hidden>En el carro</h2>
+    <ul id="comprados" class="lista comprados"></ul>
+  </main>
+
+  <footer class="acciones">
+    <button id="btnCompartir" type="button">Compartir</button>
+    <button id="btnPantalla" type="button" aria-pressed="false">Pantalla encendida</button>
+    <button id="btnLimpiar" type="button" class="peligro">Quitar comprados</button>
+  </footer>
+
+  <div id="aviso" class="aviso" role="status" hidden>
+    <span id="avisoTexto"></span>
+    <button id="avisoDeshacer" type="button">Deshacer</button>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
